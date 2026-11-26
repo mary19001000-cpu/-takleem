@@ -1,0 +1,21 @@
+{
+  "name": "درع الغابة - مستشار تقليم الزيتون السوري",
+  "short_name": "درع الغابة",
+  "description": "المستشار الذكي لتقليم ورعاية أشجار الزيتون السوري بالرؤية الحاسوبية",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#122e14",
+  "theme_color": "#1e4620",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
